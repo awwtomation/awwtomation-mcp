@@ -1,6 +1,6 @@
 # Awwtomation MCP
 
-One hosted MCP server URL for 400+ business tools: Shopify, HubSpot, Stripe, Google Analytics, Notion, Slack and more. Sign in with OAuth. Every connection starts read-only.
+One hosted MCP server URL for 500+ business tools: Shopify, HubSpot, Stripe, Google Analytics, Notion, Slack and more. Sign in with OAuth. Every connection starts read-only.
 
 ```
 https://app.awwtomation.com/mcp
